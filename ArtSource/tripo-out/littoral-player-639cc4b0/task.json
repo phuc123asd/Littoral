@@ -1,0 +1,31 @@
+{
+  "task_id": "639cc4b0-aaa1-4778-93f4-d3a5a5d63f39",
+  "type": "text_to_model",
+  "status": "success",
+  "input": {
+    "pbr": true,
+    "prompt": "Realistic adult male beach volleyball athlete, full body, symmetrical straight T-pose arms horizontal, palms down, legs slightly apart, short dark hair, athletic build, fitted bright teal sleeveless sports jersey, navy board shorts, barefoot, no props, no base, no logos",
+    "delight": false,
+    "texture": true,
+    "export_uv": true,
+    "face_limit": 45000,
+    "model_version": "v3.1-20260211",
+    "texture_version": "v3.5-20260815",
+    "geometry_quality": "standard",
+    "texture_alignment": "geometry"
+  },
+  "output_fields": [
+    "model_url",
+    "rendered_image_url",
+    "generated_image_url"
+  ],
+  "credits_consumed": 20,
+  "created_at": "2026-12-16T02:48:18.174871Z",
+  "completed_at": "2026-12-16T02:49:04.088899Z",
+  "files": [
+    "model.glb",
+    "rendered_image.webp",
+    "generated_image.jpeg",
+    "preview.png"
+  ]
+}

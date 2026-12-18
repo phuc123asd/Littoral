@@ -1,0 +1,5 @@
+changed Assets/Littoral/Editor/RallyChecks.cs
+changed Assets/Littoral/Scripts/Player/Athlete.cs
+changed Assets/Littoral/Scripts/Match/Match.cs
+changed Assets/Littoral/Scripts/Core/MatchSettings.cs
+changed Assets/Littoral/Scripts/UI/MatchHud.cs

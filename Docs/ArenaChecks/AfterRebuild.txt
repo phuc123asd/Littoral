@@ -1,0 +1,26 @@
+Unity 6000.6.11f1 / Apple M2 / PC / PC_RPAsset (UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset)
+Transforms 1000, renderers 400, invalid materials 0, missing behaviours 0, lights 19
+Women net 9.5 x 0.9999999, tape 2.240, match 2.240
+Men net 9.5 x 0.9999999, tape 2.430, match 2.430
+Crown underside 13.015 m
+Free footprint collider inventory Padded post, Net, Padded post, Ball
+Orange field (9.000, 0.000, 18.000)  |  deck (47.500, 0.004, 51.500)
+Player 1 root (1.00, 1.00, 1.00), bones 65, bounds height 2.012
+Player 2 root (1.00, 1.00, 1.00), bones 65, bounds height 2.012
+Player 3 root (1.00, 1.00, 1.00), bones 65, bounds height 2.012
+Player 4 root (1.00, 1.00, 1.00), bones 65, bounds height 2.012
+Ball (0.210, 0.210, 0.210) mass 0.27
+Installed Studio Gate 16, Studio VIP 8, Studio Truss 14, Studio Lamp 70, Studio Cart 2, Studio Board 1
+Seed 701 Finished after 17437 ticks, wall 18.959s, points 12-10, contacts 87, longest 5, crossings 45, landings 64, net hits 5, actions 0,21,21,21,2,0,22,0,0,0
+Human restart passed. Service z -9.7
+Score UVs on all faces 1-2 phase Rally after 2858 ticks
+Capture 01-Court
+Capture 02-Corner
+Capture 03-Overview
+Capture 04-Roof
+Capture 05-Seating
+Capture 06-Endline
+Capture 07-Technical
+Capture 08-Gameplay
+1280x720, 60 forced GPU readbacks, 2 ticks/frame, no GUI. Mean 15.98 ms, median 15.61 ms, p95 21.55 ms, 62.6 fps equivalent.
+PASS

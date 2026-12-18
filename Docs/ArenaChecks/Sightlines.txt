@@ -1,0 +1,9 @@
+Eye 1.16 m above tread. Radial sections, empty seat backs and front rails. No occupants, aisle rails or oblique views modelled.
+sideline, focus 4.5 m, lower tier, minimum 0.169 m over front rail, row index 1
+sideline, focus 4.5 m, upper tier, minimum 0.034 m over LED rim, row index 16
+sideline, focus 0 m, lower tier, minimum 0.200 m over front rail, row index 1
+sideline, focus 0 m, upper tier, minimum 0.150 m over front rail, row index 16
+endline, focus 9 m, lower tier, minimum 0.177 m over front rail, row index 1
+endline, focus 9 m, upper tier, minimum 0.080 m over LED rim, row index 16
+endline, focus 0 m, lower tier, minimum 0.220 m over front rail, row index 1
+endline, focus 0 m, upper tier, minimum 0.169 m over front rail, row index 16

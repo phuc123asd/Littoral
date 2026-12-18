@@ -1,0 +1,56 @@
+{
+    "id": "c2b76f2a09eb46dc87df3440d59cd1e1",
+    "name": "Existing 60 fps pass",
+    "utc": "2026-12-16T16:35:55.2653180Z",
+    "status": "Human Review Required",
+    "joins": [
+        {
+            "id": "1decbb38903941e7ad4cd9125b01043f",
+            "sourceId": "ad20670306e864c17a8c34cf127c14c0:7400000",
+            "targetId": "b3fac1fb97bdc4eef9b329022f160aa7:7400000",
+            "utc": "2026-12-16T16:35:55.2653650Z",
+            "status": "Human Review Required",
+            "detail": "Pose blend sweep; stationary scene root, foot contact heuristic. No automatic technique approval.",
+            "duration": 0.20000000298023224,
+            "exitTime": 1.0,
+            "maxJointRate": 235.5406951904297,
+            "maxPelvisSpeed": 1.0081541538238525,
+            "maxRootSpeed": 0.0,
+            "maxFootSlide": 0.010393942706286907,
+            "maxRootRotation": 0.0,
+            "directionDegrees": -2.228794813156128
+        },
+        {
+            "id": "6cec8c2d8eee45eda03bced7075a791e",
+            "sourceId": "b3fac1fb97bdc4eef9b329022f160aa7:7400000",
+            "targetId": "0db45c1b0030047808c3ff1c31dbe434:7400000",
+            "utc": "2026-12-16T16:35:55.2693660Z",
+            "status": "Human Review Required",
+            "detail": "Pose blend sweep; stationary scene root, foot contact heuristic. No automatic technique approval.",
+            "duration": 0.20000000298023224,
+            "exitTime": 1.0,
+            "maxJointRate": 312.8933410644531,
+            "maxPelvisSpeed": 0.27086958289146423,
+            "maxRootSpeed": 0.0,
+            "maxFootSlide": 0.004116052761673927,
+            "maxRootRotation": 0.0,
+            "directionDegrees": -168.7451934814453
+        },
+        {
+            "id": "a5a57731c28b438f8ab134aaaffebfeb",
+            "sourceId": "0db45c1b0030047808c3ff1c31dbe434:7400000",
+            "targetId": "ad20670306e864c17a8c34cf127c14c0:7400000",
+            "utc": "2026-12-16T16:35:55.2732390Z",
+            "status": "Human Review Required",
+            "detail": "Pose blend sweep; stationary scene root, foot contact heuristic. No automatic technique approval.",
+            "duration": 0.20000000298023224,
+            "exitTime": 1.0,
+            "maxJointRate": 339.54095458984375,
+            "maxPelvisSpeed": 0.39509183168411255,
+            "maxRootSpeed": 0.0,
+            "maxFootSlide": 0.002453379798680544,
+            "maxRootRotation": 0.0,
+            "directionDegrees": 27.8914737701416
+        }
+    ]
+}

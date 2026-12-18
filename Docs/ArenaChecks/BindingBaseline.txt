@@ -1,0 +1,10 @@
+Opening scene 'Assets/Arena/Championship.unity'
+DEPLOY Ready duration=1.650s bindings=37 events=0
+DEPLOY Pass duration=0.520s bindings=37 events=1
+DEPLOY Recovery duration=0.360s bindings=37 events=0
+InvalidOperationException: Curve binding Approach
+Opening scene 'Assets/Littoral/Scenes/Littoral.unity'
+DEPLOY Ready duration=1.650s bindings=37 events=0
+DEPLOY Pass duration=0.520s bindings=37 events=1
+DEPLOY Recovery duration=0.360s bindings=37 events=0
+InvalidOperationException: Curve binding Approach

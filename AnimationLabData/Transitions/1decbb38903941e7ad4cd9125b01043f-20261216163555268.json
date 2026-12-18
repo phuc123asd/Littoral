@@ -1,0 +1,16 @@
+{
+    "id": "1decbb38903941e7ad4cd9125b01043f",
+    "sourceId": "ad20670306e864c17a8c34cf127c14c0:7400000",
+    "targetId": "b3fac1fb97bdc4eef9b329022f160aa7:7400000",
+    "utc": "2026-12-16T16:35:55.2653650Z",
+    "status": "Human Review Required",
+    "detail": "Pose blend sweep; stationary scene root, foot contact heuristic. No automatic technique approval.",
+    "duration": 0.20000000298023224,
+    "exitTime": 1.0,
+    "maxJointRate": 235.5406951904297,
+    "maxPelvisSpeed": 1.0081541538238525,
+    "maxRootSpeed": 0.0,
+    "maxFootSlide": 0.010393942706286907,
+    "maxRootRotation": 0.0,
+    "directionDegrees": -2.228794813156128
+}

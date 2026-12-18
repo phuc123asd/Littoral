@@ -1,0 +1,491 @@
+Compared with Backups/Arena-20261218/Project.tar. The original archive covers Assets, Packages, ProjectSettings and Docs. This index excludes itself.
+
+Existing files with content changes
+changed Assets/Littoral/Editor/RallyChecks.cs
+changed Assets/Littoral/Scripts/Core/MatchSettings.cs
+changed Assets/Littoral/Scripts/Match/Match.cs
+changed Assets/Littoral/Scripts/Player/Athlete.cs
+changed Assets/Littoral/Scripts/UI/MatchHud.cs
+
+New Unity and documentation files
+Assets/Arena.meta
+Assets/Arena/Championship.unity
+Assets/Arena/Championship.unity.meta
+Assets/Arena/Generated.meta
+Assets/Arena/Generated/Architecture.meta
+Assets/Arena/Generated/Architecture/Doors.fbx
+Assets/Arena/Generated/Architecture/Doors.fbx.meta
+Assets/Arena/Generated/Architecture/Footings.fbx
+Assets/Arena/Generated/Architecture/Footings.fbx.meta
+Assets/Arena/Generated/Architecture/Piers.fbx
+Assets/Arena/Generated/Architecture/Piers.fbx.meta
+Assets/Arena/Generated/Architecture/Portals.fbx
+Assets/Arena/Generated/Architecture/Portals.fbx.meta
+Assets/Arena/Generated/Architecture/Rake 01.asset
+Assets/Arena/Generated/Architecture/Rake 01.asset.meta
+Assets/Arena/Generated/Architecture/Rake 02.asset
+Assets/Arena/Generated/Architecture/Rake 02.asset.meta
+Assets/Arena/Generated/Architecture/Rake 03.asset
+Assets/Arena/Generated/Architecture/Rake 03.asset.meta
+Assets/Arena/Generated/Architecture/Rake 04.asset
+Assets/Arena/Generated/Architecture/Rake 04.asset.meta
+Assets/Arena/Generated/Architecture/Rake 05.asset
+Assets/Arena/Generated/Architecture/Rake 05.asset.meta
+Assets/Arena/Generated/Architecture/Rake 06.asset
+Assets/Arena/Generated/Architecture/Rake 06.asset.meta
+Assets/Arena/Generated/Architecture/Rake 07.asset
+Assets/Arena/Generated/Architecture/Rake 07.asset.meta
+Assets/Arena/Generated/Architecture/Rake 08.asset
+Assets/Arena/Generated/Architecture/Rake 08.asset.meta
+Assets/Arena/Generated/Architecture/Rake 09.asset
+Assets/Arena/Generated/Architecture/Rake 09.asset.meta
+Assets/Arena/Generated/Architecture/Rake 10.asset
+Assets/Arena/Generated/Architecture/Rake 10.asset.meta
+Assets/Arena/Generated/Architecture/Rake 11.asset
+Assets/Arena/Generated/Architecture/Rake 11.asset.meta
+Assets/Arena/Generated/Architecture/Rake 12.asset
+Assets/Arena/Generated/Architecture/Rake 12.asset.meta
+Assets/Arena/Generated/Architecture/Scrim.fbx
+Assets/Arena/Generated/Architecture/Scrim.fbx.meta
+Assets/Arena/Generated/Architecture/StudioGate.fbx
+Assets/Arena/Generated/Architecture/StudioGate.fbx.meta
+Assets/Arena/Generated/Architecture/Upper acoustic bays.asset
+Assets/Arena/Generated/Architecture/Upper acoustic bays.asset.meta
+Assets/Arena/Generated/LED.meta
+Assets/Arena/Generated/LED/Advertising cabinet.asset
+Assets/Arena/Generated/LED/Advertising cabinet.asset.meta
+Assets/Arena/Generated/LED/Glyph 0-0.asset
+Assets/Arena/Generated/LED/Glyph 0-0.asset.meta
+Assets/Arena/Generated/LED/Glyph 0-1.asset
+Assets/Arena/Generated/LED/Glyph 0-1.asset.meta
+Assets/Arena/Generated/LED/Glyph 0-2.asset
+Assets/Arena/Generated/LED/Glyph 0-2.asset.meta
+Assets/Arena/Generated/LED/Glyph 0-3.asset
+Assets/Arena/Generated/LED/Glyph 0-3.asset.meta
+Assets/Arena/Generated/LED/Glyph 1-0.asset
+Assets/Arena/Generated/LED/Glyph 1-0.asset.meta
+Assets/Arena/Generated/LED/Glyph 1-1.asset
+Assets/Arena/Generated/LED/Glyph 1-1.asset.meta
+Assets/Arena/Generated/LED/Glyph 1-2.asset
+Assets/Arena/Generated/LED/Glyph 1-2.asset.meta
+Assets/Arena/Generated/LED/Glyph 1-3.asset
+Assets/Arena/Generated/LED/Glyph 1-3.asset.meta
+Assets/Arena/Generated/LED/Glyph 2-0.asset
+Assets/Arena/Generated/LED/Glyph 2-0.asset.meta
+Assets/Arena/Generated/LED/Glyph 2-1.asset
+Assets/Arena/Generated/LED/Glyph 2-1.asset.meta
+Assets/Arena/Generated/LED/Glyph 2-2.asset
+Assets/Arena/Generated/LED/Glyph 2-2.asset.meta
+Assets/Arena/Generated/LED/Glyph 2-3.asset
+Assets/Arena/Generated/LED/Glyph 2-3.asset.meta
+Assets/Arena/Generated/LED/Glyph 3-0.asset
+Assets/Arena/Generated/LED/Glyph 3-0.asset.meta
+Assets/Arena/Generated/LED/Glyph 3-1.asset
+Assets/Arena/Generated/LED/Glyph 3-1.asset.meta
+Assets/Arena/Generated/LED/Glyph 3-2.asset
+Assets/Arena/Generated/LED/Glyph 3-2.asset.meta
+Assets/Arena/Generated/LED/Glyph 3-3.asset
+Assets/Arena/Generated/LED/Glyph 3-3.asset.meta
+Assets/Arena/Generated/LED/Match face 0.asset
+Assets/Arena/Generated/LED/Match face 0.asset.meta
+Assets/Arena/Generated/LED/Match face 1.asset
+Assets/Arena/Generated/LED/Match face 1.asset.meta
+Assets/Arena/Generated/LED/Match face 2.asset
+Assets/Arena/Generated/LED/Match face 2.asset.meta
+Assets/Arena/Generated/LED/Match face 3.asset
+Assets/Arena/Generated/LED/Match face 3.asset.meta
+Assets/Arena/Generated/LED/Pitchside graphics.asset
+Assets/Arena/Generated/LED/Pitchside graphics.asset.meta
+Assets/Arena/Generated/LED/StudioBoard.fbx
+Assets/Arena/Generated/LED/StudioBoard.fbx.meta
+Assets/Arena/Generated/LED/Suspension and bezels.asset
+Assets/Arena/Generated/LED/Suspension and bezels.asset.meta
+Assets/Arena/Generated/Lighting.meta
+Assets/Arena/Generated/Lighting/Optical cells.asset
+Assets/Arena/Generated/Lighting/Optical cells.asset.meta
+Assets/Arena/Generated/Lighting/StudioLamp.fbx
+Assets/Arena/Generated/Lighting/StudioLamp.fbx.meta
+Assets/Arena/Generated/Roof.meta
+Assets/Arena/Generated/Roof/Bridge webs.asset
+Assets/Arena/Generated/Roof/Bridge webs.asset.meta
+Assets/Arena/Generated/Roof/Compression ring.asset
+Assets/Arena/Generated/Roof/Compression ring.asset.meta
+Assets/Arena/Generated/Roof/Dome.fbx
+Assets/Arena/Generated/Roof/Dome.fbx.meta
+Assets/Arena/Generated/Roof/Radial Warren frame.asset
+Assets/Arena/Generated/Roof/Radial Warren frame.asset.meta
+Assets/Arena/Generated/Roof/Radial.fbx
+Assets/Arena/Generated/Roof/Radial.fbx.meta
+Assets/Arena/Generated/Roof/Rings.fbx
+Assets/Arena/Generated/Roof/Rings.fbx.meta
+Assets/Arena/Generated/Roof/Service decks and ventilation.asset
+Assets/Arena/Generated/Roof/Service decks and ventilation.asset.meta
+Assets/Arena/Generated/Roof/StudioTruss.fbx
+Assets/Arena/Generated/Roof/StudioTruss.fbx.meta
+Assets/Arena/Generated/Seating.meta
+Assets/Arena/Generated/Seating/Club distance.asset
+Assets/Arena/Generated/Seating/Club distance.asset.meta
+Assets/Arena/Generated/Seating/Distance 01.asset
+Assets/Arena/Generated/Seating/Distance 01.asset.meta
+Assets/Arena/Generated/Seating/Distance 02.asset
+Assets/Arena/Generated/Seating/Distance 02.asset.meta
+Assets/Arena/Generated/Seating/Distance 03.asset
+Assets/Arena/Generated/Seating/Distance 03.asset.meta
+Assets/Arena/Generated/Seating/Distance 04.asset
+Assets/Arena/Generated/Seating/Distance 04.asset.meta
+Assets/Arena/Generated/Seating/Distance 05.asset
+Assets/Arena/Generated/Seating/Distance 05.asset.meta
+Assets/Arena/Generated/Seating/Distance 06.asset
+Assets/Arena/Generated/Seating/Distance 06.asset.meta
+Assets/Arena/Generated/Seating/Distance 07.asset
+Assets/Arena/Generated/Seating/Distance 07.asset.meta
+Assets/Arena/Generated/Seating/Distance 08.asset
+Assets/Arena/Generated/Seating/Distance 08.asset.meta
+Assets/Arena/Generated/Seating/Distance 09.asset
+Assets/Arena/Generated/Seating/Distance 09.asset.meta
+Assets/Arena/Generated/Seating/Distance 10.asset
+Assets/Arena/Generated/Seating/Distance 10.asset.meta
+Assets/Arena/Generated/Seating/Distance 11.asset
+Assets/Arena/Generated/Seating/Distance 11.asset.meta
+Assets/Arena/Generated/Seating/Distance 12.asset
+Assets/Arena/Generated/Seating/Distance 12.asset.meta
+Assets/Arena/Generated/Seating/Moulded seat.asset
+Assets/Arena/Generated/Seating/Moulded seat.asset.meta
+Assets/Arena/Generated/Seating/Seats 01.asset
+Assets/Arena/Generated/Seating/Seats 01.asset.meta
+Assets/Arena/Generated/Seating/Seats 02.asset
+Assets/Arena/Generated/Seating/Seats 02.asset.meta
+Assets/Arena/Generated/Seating/Seats 03.asset
+Assets/Arena/Generated/Seating/Seats 03.asset.meta
+Assets/Arena/Generated/Seating/Seats 04.asset
+Assets/Arena/Generated/Seating/Seats 04.asset.meta
+Assets/Arena/Generated/Seating/Seats 05.asset
+Assets/Arena/Generated/Seating/Seats 05.asset.meta
+Assets/Arena/Generated/Seating/Seats 06.asset
+Assets/Arena/Generated/Seating/Seats 06.asset.meta
+Assets/Arena/Generated/Seating/Seats 07.asset
+Assets/Arena/Generated/Seating/Seats 07.asset.meta
+Assets/Arena/Generated/Seating/Seats 08.asset
+Assets/Arena/Generated/Seating/Seats 08.asset.meta
+Assets/Arena/Generated/Seating/Seats 09.asset
+Assets/Arena/Generated/Seating/Seats 09.asset.meta
+Assets/Arena/Generated/Seating/Seats 10.asset
+Assets/Arena/Generated/Seating/Seats 10.asset.meta
+Assets/Arena/Generated/Seating/Seats 11.asset
+Assets/Arena/Generated/Seating/Seats 11.asset.meta
+Assets/Arena/Generated/Seating/Seats 12.asset
+Assets/Arena/Generated/Seating/Seats 12.asset.meta
+Assets/Arena/Generated/Seating/StudioVIP.fbx
+Assets/Arena/Generated/Seating/StudioVIP.fbx.meta
+Assets/Arena/Generated/VolleyballEquipment.meta
+Assets/Arena/Generated/VolleyballEquipment/Referee guard.asset
+Assets/Arena/Generated/VolleyballEquipment/Referee guard.asset.meta
+Assets/Arena/Generated/VolleyballEquipment/Regulation finish.asset
+Assets/Arena/Generated/VolleyballEquipment/Regulation finish.asset.meta
+Assets/Arena/Generated/VolleyballEquipment/Satin finish.asset
+Assets/Arena/Generated/VolleyballEquipment/Satin finish.asset.meta
+Assets/Arena/Generated/VolleyballEquipment/Seven seat bench.asset
+Assets/Arena/Generated/VolleyballEquipment/Seven seat bench.asset.meta
+Assets/Arena/Generated/VolleyballEquipment/StudioCart.fbx
+Assets/Arena/Generated/VolleyballEquipment/StudioCart.fbx.meta
+Assets/Arena/Indoor match.asset
+Assets/Arena/Indoor match.asset.meta
+Assets/Arena/Materials.meta
+Assets/Arena/Materials/Amber.mat
+Assets/Arena/Materials/Amber.mat.meta
+Assets/Arena/Materials/Apron.mat
+Assets/Arena/Materials/Apron.mat.meta
+Assets/Arena/Materials/Ash.mat
+Assets/Arena/Materials/Ash.mat.meta
+Assets/Arena/Materials/Black.mat
+Assets/Arena/Materials/Black.mat.meta
+Assets/Arena/Materials/Clay.mat
+Assets/Arena/Materials/Clay.mat.meta
+Assets/Arena/Materials/Clearcoat.mat
+Assets/Arena/Materials/Clearcoat.mat.meta
+Assets/Arena/Materials/Cobalt.mat
+Assets/Arena/Materials/Cobalt.mat.meta
+Assets/Arena/Materials/Concrete.mat
+Assets/Arena/Materials/Concrete.mat.meta
+Assets/Arena/Materials/Digits.mat
+Assets/Arena/Materials/Digits.mat.meta
+Assets/Arena/Materials/Gate0.mat
+Assets/Arena/Materials/Gate0.mat.meta
+Assets/Arena/Materials/Gate1.mat
+Assets/Arena/Materials/Gate1.mat.meta
+Assets/Arena/Materials/Gate2.mat
+Assets/Arena/Materials/Gate2.mat.meta
+Assets/Arena/Materials/Gate3.mat
+Assets/Arena/Materials/Gate3.mat.meta
+Assets/Arena/Materials/Gate4.mat
+Assets/Arena/Materials/Gate4.mat.meta
+Assets/Arena/Materials/Gate5.mat
+Assets/Arena/Materials/Gate5.mat.meta
+Assets/Arena/Materials/Gate6.mat
+Assets/Arena/Materials/Gate6.mat.meta
+Assets/Arena/Materials/Gate7.mat
+Assets/Arena/Materials/Gate7.mat.meta
+Assets/Arena/Materials/Graphite.mat
+Assets/Arena/Materials/Graphite.mat.meta
+Assets/Arena/Materials/Ice.mat
+Assets/Arena/Materials/Ice.mat.meta
+Assets/Arena/Materials/IndoorWeave.shader
+Assets/Arena/Materials/IndoorWeave.shader.meta
+Assets/Arena/Materials/Ink.mat
+Assets/Arena/Materials/Ink.mat.meta
+Assets/Arena/Materials/Marine.mat
+Assets/Arena/Materials/Marine.mat.meta
+Assets/Arena/Materials/Matrix0.mat
+Assets/Arena/Materials/Matrix0.mat.meta
+Assets/Arena/Materials/Matrix1.mat
+Assets/Arena/Materials/Matrix1.mat.meta
+Assets/Arena/Materials/Pearl.mat
+Assets/Arena/Materials/Pearl.mat.meta
+Assets/Arena/Materials/Rib.mat
+Assets/Arena/Materials/Rib.mat.meta
+Assets/Arena/Materials/Ribbon0.mat
+Assets/Arena/Materials/Ribbon0.mat.meta
+Assets/Arena/Materials/Ribbon1.mat
+Assets/Arena/Materials/Ribbon1.mat.meta
+Assets/Arena/Materials/Ribbon2.mat
+Assets/Arena/Materials/Ribbon2.mat.meta
+Assets/Arena/Materials/Ribbon3.mat
+Assets/Arena/Materials/Ribbon3.mat.meta
+Assets/Arena/Materials/Royal.mat
+Assets/Arena/Materials/Royal.mat.meta
+Assets/Arena/Materials/Silver.mat
+Assets/Arena/Materials/Silver.mat.meta
+Assets/Arena/Materials/Sky.mat
+Assets/Arena/Materials/Sky.mat.meta
+Assets/Arena/Materials/Smoke.mat
+Assets/Arena/Materials/Smoke.mat.meta
+Assets/Arena/Materials/SportCoat.shader
+Assets/Arena/Materials/SportCoat.shader.meta
+Assets/Arena/Materials/SteelBlue.mat
+Assets/Arena/Materials/SteelBlue.mat.meta
+Assets/Arena/Materials/Studio Board.mat
+Assets/Arena/Materials/Studio Board.mat.meta
+Assets/Arena/Materials/Studio Cart.mat
+Assets/Arena/Materials/Studio Cart.mat.meta
+Assets/Arena/Materials/Studio Gate.mat
+Assets/Arena/Materials/Studio Gate.mat.meta
+Assets/Arena/Materials/Studio Lamp.mat
+Assets/Arena/Materials/Studio Lamp.mat.meta
+Assets/Arena/Materials/Studio Truss.mat
+Assets/Arena/Materials/Studio Truss.mat.meta
+Assets/Arena/Materials/Studio VIP.mat
+Assets/Arena/Materials/Studio VIP.mat.meta
+Assets/Arena/Materials/Underseat.mat
+Assets/Arena/Materials/Underseat.mat.meta
+Assets/Arena/Materials/Vermilion.mat
+Assets/Arena/Materials/Vermilion.mat.meta
+Assets/Arena/Materials/Wall.mat
+Assets/Arena/Materials/Wall.mat.meta
+Assets/Arena/Materials/Weave.mat
+Assets/Arena/Materials/Weave.mat.meta
+Assets/Arena/Materials/White.mat
+Assets/Arena/Materials/White.mat.meta
+Assets/Arena/Prefabs.meta
+Assets/Arena/Prefabs/Crown.prefab
+Assets/Arena/Prefabs/Crown.prefab.meta
+Assets/Arena/Prefabs/Dome   •   radial truss.prefab
+Assets/Arena/Prefabs/Dome   •   radial truss.prefab.meta
+Assets/Arena/Prefabs/Floodlight   •   five cell bank.prefab
+Assets/Arena/Prefabs/Floodlight   •   five cell bank.prefab.meta
+Assets/Arena/Prefabs/Folded shell.prefab
+Assets/Arena/Prefabs/Folded shell.prefab.meta
+Assets/Arena/Prefabs/Grandstand 01.prefab
+Assets/Arena/Prefabs/Grandstand 01.prefab.meta
+Assets/Arena/Prefabs/Grandstand 02.prefab
+Assets/Arena/Prefabs/Grandstand 02.prefab.meta
+Assets/Arena/Prefabs/Grandstand 03.prefab
+Assets/Arena/Prefabs/Grandstand 03.prefab.meta
+Assets/Arena/Prefabs/Grandstand 04.prefab
+Assets/Arena/Prefabs/Grandstand 04.prefab.meta
+Assets/Arena/Prefabs/Grandstand 05.prefab
+Assets/Arena/Prefabs/Grandstand 05.prefab.meta
+Assets/Arena/Prefabs/Grandstand 06.prefab
+Assets/Arena/Prefabs/Grandstand 06.prefab.meta
+Assets/Arena/Prefabs/Grandstand 07.prefab
+Assets/Arena/Prefabs/Grandstand 07.prefab.meta
+Assets/Arena/Prefabs/Grandstand 08.prefab
+Assets/Arena/Prefabs/Grandstand 08.prefab.meta
+Assets/Arena/Prefabs/Grandstand 09.prefab
+Assets/Arena/Prefabs/Grandstand 09.prefab.meta
+Assets/Arena/Prefabs/Grandstand 10.prefab
+Assets/Arena/Prefabs/Grandstand 10.prefab.meta
+Assets/Arena/Prefabs/Grandstand 11.prefab
+Assets/Arena/Prefabs/Grandstand 11.prefab.meta
+Assets/Arena/Prefabs/Grandstand 12.prefab
+Assets/Arena/Prefabs/Grandstand 12.prefab.meta
+Assets/Arena/Prefabs/Indoor court.prefab
+Assets/Arena/Prefabs/Indoor court.prefab.meta
+Assets/Arena/Prefabs/LED   •   sideline case.prefab
+Assets/Arena/Prefabs/LED   •   sideline case.prefab.meta
+Assets/Arena/Prefabs/Studio Board.prefab
+Assets/Arena/Prefabs/Studio Board.prefab.meta
+Assets/Arena/Prefabs/Studio Cart.prefab
+Assets/Arena/Prefabs/Studio Cart.prefab.meta
+Assets/Arena/Prefabs/Studio Gate.prefab
+Assets/Arena/Prefabs/Studio Gate.prefab.meta
+Assets/Arena/Prefabs/Studio Lamp.prefab
+Assets/Arena/Prefabs/Studio Lamp.prefab.meta
+Assets/Arena/Prefabs/Studio Truss.prefab
+Assets/Arena/Prefabs/Studio Truss.prefab.meta
+Assets/Arena/Prefabs/Studio VIP.prefab
+Assets/Arena/Prefabs/Studio VIP.prefab.meta
+Assets/Arena/Prefabs/Team bench.prefab
+Assets/Arena/Prefabs/Team bench.prefab.meta
+Assets/Arena/Prefabs/Warren bridge   •   six metre bay.prefab
+Assets/Arena/Prefabs/Warren bridge   •   six metre bay.prefab.meta
+Assets/Arena/Scripts.meta
+Assets/Arena/Scripts/ArenaScore.cs
+Assets/Arena/Scripts/ArenaScore.cs.meta
+Assets/Arena/Scripts/CompetitionNet.cs
+Assets/Arena/Scripts/CompetitionNet.cs.meta
+Assets/Arena/Scripts/Editor.meta
+Assets/Arena/Scripts/Editor/ArenaReview.cs
+Assets/Arena/Scripts/Editor/ArenaReview.cs.meta
+Assets/Arena/Scripts/Editor/Bowl.cs
+Assets/Arena/Scripts/Editor/Bowl.cs.meta
+Assets/Arena/Scripts/Editor/Competition.cs
+Assets/Arena/Scripts/Editor/Competition.cs.meta
+Assets/Arena/Scripts/Editor/Fabrication.cs
+Assets/Arena/Scripts/Editor/Fabrication.cs.meta
+Assets/Arena/Scripts/Editor/Modules.cs
+Assets/Arena/Scripts/Editor/Modules.cs.meta
+Assets/Arena/Scripts/Editor/Rigging.cs
+Assets/Arena/Scripts/Editor/Rigging.cs.meta
+Assets/Arena/Scripts/SurfaceContact.cs
+Assets/Arena/Scripts/SurfaceContact.cs.meta
+Assets/Arena/Textures.meta
+Assets/Arena/Textures/BoardAlbedo.png
+Assets/Arena/Textures/BoardAlbedo.png.meta
+Assets/Arena/Textures/BoardMask.png
+Assets/Arena/Textures/BoardMask.png.meta
+Assets/Arena/Textures/BoardNormal.png
+Assets/Arena/Textures/BoardNormal.png.meta
+Assets/Arena/Textures/CartAlbedo.png
+Assets/Arena/Textures/CartAlbedo.png.meta
+Assets/Arena/Textures/CartMask.png
+Assets/Arena/Textures/CartMask.png.meta
+Assets/Arena/Textures/CartNormal.png
+Assets/Arena/Textures/CartNormal.png.meta
+Assets/Arena/Textures/Digits.png
+Assets/Arena/Textures/Digits.png.meta
+Assets/Arena/Textures/Gate0.png
+Assets/Arena/Textures/Gate0.png.meta
+Assets/Arena/Textures/Gate1.png
+Assets/Arena/Textures/Gate1.png.meta
+Assets/Arena/Textures/Gate2.png
+Assets/Arena/Textures/Gate2.png.meta
+Assets/Arena/Textures/Gate3.png
+Assets/Arena/Textures/Gate3.png.meta
+Assets/Arena/Textures/Gate4.png
+Assets/Arena/Textures/Gate4.png.meta
+Assets/Arena/Textures/Gate5.png
+Assets/Arena/Textures/Gate5.png.meta
+Assets/Arena/Textures/Gate6.png
+Assets/Arena/Textures/Gate6.png.meta
+Assets/Arena/Textures/Gate7.png
+Assets/Arena/Textures/Gate7.png.meta
+Assets/Arena/Textures/GateAlbedo.png
+Assets/Arena/Textures/GateAlbedo.png.meta
+Assets/Arena/Textures/GateMask.png
+Assets/Arena/Textures/GateMask.png.meta
+Assets/Arena/Textures/GateNormal.png
+Assets/Arena/Textures/GateNormal.png.meta
+Assets/Arena/Textures/LampAlbedo.png
+Assets/Arena/Textures/LampAlbedo.png.meta
+Assets/Arena/Textures/LampMask.png
+Assets/Arena/Textures/LampMask.png.meta
+Assets/Arena/Textures/LampNormal.png
+Assets/Arena/Textures/LampNormal.png.meta
+Assets/Arena/Textures/Matrix0.png
+Assets/Arena/Textures/Matrix0.png.meta
+Assets/Arena/Textures/Matrix1.png
+Assets/Arena/Textures/Matrix1.png.meta
+Assets/Arena/Textures/Ribbon0.png
+Assets/Arena/Textures/Ribbon0.png.meta
+Assets/Arena/Textures/Ribbon1.png
+Assets/Arena/Textures/Ribbon1.png.meta
+Assets/Arena/Textures/Ribbon2.png
+Assets/Arena/Textures/Ribbon2.png.meta
+Assets/Arena/Textures/Ribbon3.png
+Assets/Arena/Textures/Ribbon3.png.meta
+Assets/Arena/Textures/TrussAlbedo.png
+Assets/Arena/Textures/TrussAlbedo.png.meta
+Assets/Arena/Textures/TrussMask.png
+Assets/Arena/Textures/TrussMask.png.meta
+Assets/Arena/Textures/TrussNormal.png
+Assets/Arena/Textures/TrussNormal.png.meta
+Assets/Arena/Textures/VIPAlbedo.png
+Assets/Arena/Textures/VIPAlbedo.png.meta
+Assets/Arena/Textures/VIPMask.png
+Assets/Arena/Textures/VIPMask.png.meta
+Assets/Arena/Textures/VIPNormal.png
+Assets/Arena/Textures/VIPNormal.png.meta
+Docs/ArenaChecks/AI.csv
+Docs/ArenaChecks/AfterRebuild.txt
+Docs/ArenaChecks/Beach/AI.csv
+Docs/ArenaChecks/Beach/Checks.txt
+Docs/ArenaChecks/Beach/Pass-contact.png
+Docs/ArenaChecks/Beach/Pass.csv
+Docs/ArenaChecks/Beach/Set.csv
+Docs/ArenaChecks/Beach/ShortSpike.csv
+Docs/ArenaChecks/Beach/Spike-absorption.png
+Docs/ArenaChecks/Beach/Spike-approach.png
+Docs/ArenaChecks/Beach/Spike-contact.png
+Docs/ArenaChecks/Beach/Spike-plant.png
+Docs/ArenaChecks/Beach/Spike.csv
+Docs/ArenaChecks/BeachSmoke.txt
+Docs/ArenaChecks/BindingBaseline.txt
+Docs/ArenaChecks/Checks.txt
+Docs/ArenaChecks/Pass-contact.png
+Docs/ArenaChecks/Pass.csv
+Docs/ArenaChecks/PoseTraces.sha256
+Docs/ArenaChecks/Set.csv
+Docs/ArenaChecks/ShortSpike.csv
+Docs/ArenaChecks/Sightlines.txt
+Docs/ArenaChecks/SourceComparison.txt
+Docs/ArenaChecks/Spike-absorption.png
+Docs/ArenaChecks/Spike-approach.png
+Docs/ArenaChecks/Spike-contact.png
+Docs/ArenaChecks/Spike-plant.png
+Docs/ArenaChecks/Spike.csv
+Docs/ArenaViews/01-Court.png
+Docs/ArenaViews/02-Corner.png
+Docs/ArenaViews/03-Overview.png
+Docs/ArenaViews/04-Roof.png
+Docs/ArenaViews/05-Seating.png
+Docs/ArenaViews/06-Endline.png
+Docs/ArenaViews/07-Technical.png
+Docs/ArenaViews/08-Gameplay.png
+Docs/ArenaViews/Before-Source.png
+Docs/ArenaViews/Measurements.txt
+Docs/Arena_Architecture_Audit.md
+Docs/Arena_Performance_Gameplay.md
+Docs/Arena_Upgrade_Report.md
+Docs/Tripo_Asset_Generation.md
+
+Production sources, utilities and recovery files outside the archive comparison
+ArtSource/Arena/Board.glb
+ArtSource/Arena/Board.npz
+ArtSource/Arena/Cart.glb
+ArtSource/Arena/Cart.npz
+ArtSource/Arena/Gate.glb
+ArtSource/Arena/Gate.npz
+ArtSource/Arena/Lamp.glb
+ArtSource/Arena/Lamp.npz
+ArtSource/Arena/Truss.glb
+ArtSource/Arena/Truss.npz
+ArtSource/Arena/VIP.glb
+ArtSource/Arena/VIP.npz
+Backups/Arena-20261218/Project.tar
+Backups/Arena-20261218/SHA256
+Backups/Arena-20261218/Source.blend
+Tools/Arena/ExportModules.py
+Tools/Arena/ExtractShell.py
+Tools/Arena/Graphics.py
+Tools/Arena/Reduce.py
+Tools/Arena/Sightlines.py

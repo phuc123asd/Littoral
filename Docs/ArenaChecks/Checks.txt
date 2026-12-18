@@ -1,0 +1,26 @@
+Ready duration=1.650s bindings=37 events=0
+Pass duration=0.520s bindings=37 events=1
+Recovery duration=0.360s bindings=37 events=0
+Approach duration=1.600s bindings=301 events=0
+Spike duration=0.520s bindings=37 events=1
+Landing duration=0.230s bindings=37 events=0
+Scene 1000 transforms, 3003 visible reference fields, four valid avatars. No missing scripts, broken serialized links or duplicate behaviours. 10 base states.
+Pass contactBy=0 kind=Pass tick=81 start=63 marker=81 skinMm=1.0251 residualMm=0.000 speed=8.53
+Pass-contact rendered. Ball transform to physics separation 0.000 mm.
+Pass hit=81 actionStart=63 events=1 dispatched=1 contactDelay=180ms jumpM=0.000 landingTick=-1 stanceTicks=28 driftMm=0.0007 minSkinMm=0.351 maxStep=144.25 on mixamorig:RightHand tick=164 exit=None
+FAIL Unfinished recovery or sharp transition Pass
+Spike-approach rendered. Ball transform to physics separation 0.000 mm.
+Spike-plant rendered. Ball transform to physics separation 0.000 mm.
+Spike contactBy=0 kind=Spike tick=136 start=117 marker=136 skinMm=0.8261 residualMm=0.000 speed=15.85
+Spike-contact rendered. Ball transform to physics separation 0.000 mm.
+Spike-absorption rendered. Ball transform to physics separation 0.000 mm.
+Spike hit=136 actionStart=117 events=1 dispatched=1 contactDelay=190ms jumpM=0.777 landingTick=173 stanceTicks=58 driftMm=0.0016 minSkinMm=-94.677 maxStep=98.69 on mixamorig:LeftArm tick=169 exit=None
+FAIL Skin or support failure Spike
+Set contactBy=0 kind=Set tick=78 start=61 marker=-1 skinMm=n/a residualMm=n/a speed=7.97
+Set hit=78 actionStart=61 events=1 dispatched=0 contactDelay=170ms jumpM=0.000 landingTick=-1 stanceTicks=0 driftMm=0.0000 minSkinMm=n/a maxStep=44.50 on mixamorig:LeftArm tick=61 exit=None
+ShortSpike contactBy=0 kind=Spike tick=77 start=58 marker=77 skinMm=0.8262 residualMm=0.000 speed=15.76
+ShortSpike hit=77 actionStart=58 events=1 dispatched=1 contactDelay=190ms jumpM=0.777 landingTick=114 stanceTicks=57 driftMm=0.0016 minSkinMm=-94.677 maxStep=98.69 on mixamorig:LeftArm tick=110 exit=None
+FAIL Skin or support failure ShortSpike
+Virtual controls passed service, sprint 6.30 m/s, jump, swap, pause and resume.
+AI passes=20 spikes=20 rally=8 acceptedAfterMarker=0 worstAbsSkinMm=33.94 contacts=86
+FAIL AI marker or skin clearance

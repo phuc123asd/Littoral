@@ -1,0 +1,272 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbc8257e7c88549ef91ba950aa6a91a6, type: 3}
+  m_Name: Library
+  m_EditorClassIdentifier: Assembly-CSharp::Littoral.AnimationLab.LabLibrary
+  productionPrefab: {fileID: 604037045912487396, guid: adb8070f2bdaa45fa95d8342d1bd0723, type: 3}
+  font: {fileID: 12800000, guid: a3631d4ef7b804bfa832be24261bfbdd, type: 3}
+  fontAsset: {fileID: 11400000, guid: db2309c181202468e8990251c1c4539b, type: 2}
+  debugMaterial: {fileID: 2100000, guid: 0c76b18ad519f46a1aaac4a3f9ffc55b, type: 2}
+  productionSettings: {fileID: 11400000, guid: 139099fe032b44a8696600a4903c0e4f, type: 2}
+  entries:
+  - id: cddec938b7d9e4de394a090400623092:Approach
+    path: Assets/Littoral/Animations/Approach.anim
+    group: LOCOMOTION
+    original: {fileID: 7400000, guid: cddec938b7d9e4de394a090400623092, type: 2}
+    refined: {fileID: 7400000, guid: aa133d89219904169a241efe7ee22fce, type: 2}
+    directionFields: 1
+    auditStatus: Available
+    notes: Requires visual review; original preserved
+  - id: 6962cf2840f534a5dbe9f989f5b30b70:Back
+    path: Assets/Littoral/Animations/Back.anim
+    group: LOCOMOTION
+    original: {fileID: 7400000, guid: 6962cf2840f534a5dbe9f989f5b30b70, type: 2}
+    refined: {fileID: 7400000, guid: c7092f2000e9f450ca6e1870124e2be6, type: 2}
+    directionFields: 1
+    auditStatus: Available
+    notes: Requires visual review; original preserved
+  - id: 2e671e721eb5e4e9c91807e86233fd42:Block
+    path: Assets/Littoral/Animations/Block.anim
+    group: DEFENSE
+    original: {fileID: 7400000, guid: 2e671e721eb5e4e9c91807e86233fd42, type: 2}
+    refined: {fileID: 7400000, guid: 6d6dc5e4d46554f08af19a6c2df4d80c, type: 2}
+    directionFields: 1
+    auditStatus: Available
+    notes: Requires visual review; original preserved
+  - id: 34920a17193f5449898eda9441642d24:Dive
+    path: Assets/Littoral/Animations/Dive.anim
+    group: DEFENSE
+    original: {fileID: 7400000, guid: 34920a17193f5449898eda9441642d24, type: 2}
+    refined: {fileID: 7400000, guid: 3b9b0e7ccd8bc4bcca3bfd0d437c3643, type: 2}
+    directionFields: 1
+    auditStatus: Available
+    notes: Requires visual review; original preserved
+  - id: d000fc15a948a4772b3210f0133ff22c:Forward
+    path: Assets/Littoral/Animations/Forward.anim
+    group: LOCOMOTION
+    original: {fileID: 7400000, guid: d000fc15a948a4772b3210f0133ff22c, type: 2}
+    refined: {fileID: 7400000, guid: 31898a44092f849eaba645a2dcb736eb, type: 2}
+    directionFields: 1
+    auditStatus: Available
+    notes: Requires visual review; original preserved
+  - id: 17a66ace204b74ae5b8e85a3d811e0e0:Idle
+    path: Assets/Littoral/Animations/Idle.anim
+    group: IDLE
+    original: {fileID: 7400000, guid: 17a66ace204b74ae5b8e85a3d811e0e0, type: 2}
+    refined: {fileID: 7400000, guid: 10d840cb0c2394a09b5334a30aa81d77, type: 2}
+    directionFields: 1
+    auditStatus: Available
+    notes: Requires visual review; original preserved
+  - id: 0389abd13bd024c04a7a727529c576af:Jump
+    path: Assets/Littoral/Animations/Jump.anim
+    group: DEFENSE
+    original: {fileID: 7400000, guid: 0389abd13bd024c04a7a727529c576af, type: 2}
+    refined: {fileID: 7400000, guid: 73c1d7d248848480abab7457d07249d5, type: 2}
+    directionFields: 1
+    auditStatus: Available
+    notes: Requires visual review; original preserved
+  - id: b10c29edf742e486e8d42e3f604f385f:Landing
+    path: Assets/Littoral/Animations/Landing.anim
+    group: DEFENSE
+    original: {fileID: 7400000, guid: b10c29edf742e486e8d42e3f604f385f, type: 2}
+    refined: {fileID: 7400000, guid: 47ca7557c6f85477283932d396a2fab6, type: 2}
+    directionFields: 1
+    auditStatus: Available
+    notes: Requires visual review; original preserved
+  - id: 0951f36c6d1f94bba94693ee448cf59e:Left
+    path: Assets/Littoral/Animations/Left.anim
+    group: LOCOMOTION
+    original: {fileID: 7400000, guid: 0951f36c6d1f94bba94693ee448cf59e, type: 2}
+    refined: {fileID: 7400000, guid: 0007f8e36977a4e9e848f3fa3bf99558, type: 2}
+    directionFields: 1
+    auditStatus: Available
+    notes: Requires visual review; original preserved
+  - id: 37c293bd7ffac4482a737896ae9f0d17:Pass
+    path: Assets/Littoral/Animations/Pass.anim
+    group: RECEPTION
+    original: {fileID: 7400000, guid: 37c293bd7ffac4482a737896ae9f0d17, type: 2}
+    refined: {fileID: 7400000, guid: 9b73c54696d7043cf9527758465864d9, type: 2}
+    directionFields: 1
+    auditStatus: Available
+    notes: Requires visual review; original preserved
+  - id: 089b42fbfba284e36b9309df1d14ac77:Ready
+    path: Assets/Littoral/Animations/Ready.anim
+    group: IDLE
+    original: {fileID: 7400000, guid: 089b42fbfba284e36b9309df1d14ac77, type: 2}
+    refined: {fileID: 7400000, guid: c93db0cfeffbd4188a6b9f8c25551a46, type: 2}
+    directionFields: 1
+    auditStatus: Available
+    notes: Requires visual review; original preserved
+  - id: 598794c9f86484d5fbca000b0e04b911:Recovery
+    path: Assets/Littoral/Animations/Recovery.anim
+    group: DEFENSE
+    original: {fileID: 7400000, guid: 598794c9f86484d5fbca000b0e04b911, type: 2}
+    refined: {fileID: 7400000, guid: c03287e7d0d674ab7ba8b1e1f7e8e85f, type: 2}
+    directionFields: 1
+    auditStatus: Available
+    notes: Requires visual review; original preserved
+  - id: fd75885c0da214fec94ee33df5fdcf36:Rhythm
+    path: Assets/Littoral/Animations/Rhythm.anim
+    group: OTHER
+    original: {fileID: 7400000, guid: fd75885c0da214fec94ee33df5fdcf36, type: 2}
+    refined: {fileID: 7400000, guid: 0dff8bff7a5ca4ced977900517cc58de, type: 2}
+    directionFields: 1
+    auditStatus: Incomplete
+    notes: Additive focus channel; not a standalone action
+  - id: 6621e346b2a264903be1f5a9e5d90abc:Right
+    path: Assets/Littoral/Animations/Right.anim
+    group: LOCOMOTION
+    original: {fileID: 7400000, guid: 6621e346b2a264903be1f5a9e5d90abc, type: 2}
+    refined: {fileID: 7400000, guid: a8e49c5d399f84f06b8be529901cc4f1, type: 2}
+    directionFields: 1
+    auditStatus: Available
+    notes: Requires visual review; original preserved
+  - id: 1e0bd2115b7d74cc9ac1153c5926452b:Run
+    path: Assets/Littoral/Animations/Run.anim
+    group: LOCOMOTION
+    original: {fileID: 7400000, guid: 1e0bd2115b7d74cc9ac1153c5926452b, type: 2}
+    refined: {fileID: 7400000, guid: 1f9810ae446394708bfb2a08e5b4a364, type: 2}
+    directionFields: 1
+    auditStatus: Available
+    notes: Requires visual review; original preserved
+  - id: 3101f24682df74c0dbecda5a2424de5a:Serve
+    path: Assets/Littoral/Animations/Serve.anim
+    group: SERVING
+    original: {fileID: 7400000, guid: 3101f24682df74c0dbecda5a2424de5a, type: 2}
+    refined: {fileID: 7400000, guid: bb801d5b8573d40e4980cd2d3236fdf5, type: 2}
+    directionFields: 1
+    auditStatus: Available
+    notes: Requires visual review; original preserved
+  - id: 82f074a3b20e4401c85f0ace8680a556:Set
+    path: Assets/Littoral/Animations/Set.anim
+    group: SETTING
+    original: {fileID: 7400000, guid: 82f074a3b20e4401c85f0ace8680a556, type: 2}
+    refined: {fileID: 7400000, guid: 72e53e250920446589921a65696dfa2e, type: 2}
+    directionFields: 1
+    auditStatus: Available
+    notes: Requires visual review; original preserved
+  - id: fdf3d629911e341eaa774f8a5758b7db:Spike
+    path: Assets/Littoral/Animations/Spike.anim
+    group: ATTACK
+    original: {fileID: 7400000, guid: fdf3d629911e341eaa774f8a5758b7db, type: 2}
+    refined: {fileID: 7400000, guid: e36f9396e263e43e28028780c5c2393f, type: 2}
+    directionFields: 1
+    auditStatus: Available
+    notes: Requires visual review; original preserved
+  - id: 8bba4e1ac4561423a8c5ad0c4c75b2eb:Walk
+    path: Assets/Littoral/Animations/Walk.anim
+    group: LOCOMOTION
+    original: {fileID: 7400000, guid: 8bba4e1ac4561423a8c5ad0c4c75b2eb, type: 2}
+    refined: {fileID: 7400000, guid: e9fbf806ac6e241d3a23ceb081c4e909, type: 2}
+    directionFields: 1
+    auditStatus: Available
+    notes: Requires visual review; original preserved
+  requirements:
+  - group: IDLE
+    label: Idle
+    clipIds:
+    - Idle
+  - group: IDLE
+    label: Ready Stance
+    clipIds:
+    - Ready
+  - group: LOCOMOTION
+    label: Walk
+    clipIds:
+    - Walk
+  - group: LOCOMOTION
+    label: Run
+    clipIds:
+    - Run
+  - group: LOCOMOTION
+    label: Shuffle Left
+    clipIds:
+    - Left
+  - group: LOCOMOTION
+    label: Shuffle Right
+    clipIds:
+    - Right
+  - group: LOCOMOTION
+    label: Shuffle Forward
+    clipIds:
+    - Forward
+  - group: LOCOMOTION
+    label: Shuffle Backward
+    clipIds:
+    - Back
+  - group: RECEPTION
+    label: Forearm Pass
+    clipIds:
+    - Pass
+  - group: RECEPTION
+    label: Moving Forearm Pass
+    clipIds: []
+  - group: RECEPTION
+    label: Recovery
+    clipIds:
+    - Recovery
+  - group: SETTING
+    label: Overhead Set
+    clipIds:
+    - Set
+  - group: SETTING
+    label: Jump Set
+    clipIds: []
+  - group: SETTING
+    label: Moving Set
+    clipIds: []
+  - group: SETTING
+    label: Back Set
+    clipIds: []
+  - group: ATTACK
+    label: Spike Approach
+    clipIds:
+    - Approach
+  - group: ATTACK
+    label: Spike Load
+    clipIds: []
+  - group: ATTACK
+    label: Spike
+    clipIds:
+    - Spike
+  - group: ATTACK
+    label: Spike Follow-through
+    clipIds: []
+  - group: ATTACK
+    label: Spike Landing
+    clipIds:
+    - Landing
+  - group: DEFENSE
+    label: Block Ready
+    clipIds: []
+  - group: DEFENSE
+    label: Block Jump
+    clipIds:
+    - Block
+  - group: DEFENSE
+    label: Block Landing
+    clipIds: []
+  - group: DEFENSE
+    label: Dive
+    clipIds:
+    - Dive
+  - group: DEFENSE
+    label: Dive Recovery
+    clipIds:
+    - Recovery
+  - group: SERVING
+    label: Standing Serve
+    clipIds:
+    - Serve
+  - group: SERVING
+    label: Jump Serve
+    clipIds: []

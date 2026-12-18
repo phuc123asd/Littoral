@@ -1,0 +1,7 @@
+Opening scene 'Assets/Littoral/Scenes/Littoral.unity'
+LITTORAL complete Finished time 174.3535 winner 0 total 12,10 contacts 87 actions 0,21,21,21,2,0,22,0,0,0 max 5 crosses 45 land 64 net 5
+LITTORAL level 0 sets 1,0 points 3,0 contacts 15 max 7 action totals 0,4,4,4,0,0,3,0,0,0
+LITTORAL level 1 sets 2,1 points 55,47 contacts 458 max 10 action totals 0,109,114,114,16,3,102,0,0,0
+LITTORAL level 2 sets 0,1 points 9,11 contacts 83 max 5 action totals 0,20,20,20,3,0,20,0,0,0
+LITTORAL level 3 sets 1,0 points 20,18 contacts 167 max 10 action totals 0,41,42,42,4,0,38,0,0,0
+LITTORAL PASS

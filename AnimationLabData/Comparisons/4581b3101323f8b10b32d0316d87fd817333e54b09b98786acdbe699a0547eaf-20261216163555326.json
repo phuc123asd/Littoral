@@ -1,0 +1,18 @@
+{
+    "leftId": "ad20670306e864c17a8c34cf127c14c0:7400000",
+    "rightId": "73da7bd0de8c44f0898a5456be3c1dcb:7400000",
+    "leftHash": "27557d737e33625a62f182b9b1f51509ad1394a9e8edd05e08a913181c555473",
+    "rightHash": "27557d737e33625a62f182b9b1f51509ad1394a9e8edd05e08a913181c555473",
+    "utc": "2026-12-16T16:35:55.2790960Z",
+    "status": "Human Review Required",
+    "leftDuration": 0.3199999928474426,
+    "rightDuration": 0.3199999928474426,
+    "maxJointDifference": 0.0,
+    "maxRootDistance": 0.0,
+    "maxPelvisDistance": 0.0,
+    "maxBoneTrajectoryDistance": 0.0,
+    "maxComDistance": 0.0,
+    "contactDisagreementFraction": 0.0,
+    "maxMeshVertexDistance": 0.0,
+    "normalizedSamples": 61
+}

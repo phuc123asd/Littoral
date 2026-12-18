@@ -1,0 +1,23 @@
+{
+  "task_id": "60ad0797-0224-4a55-aa05-bd0624653c37",
+  "type": "animate_rig",
+  "status": "success",
+  "input": {
+    "spec": "mixamo",
+    "topology": "biped",
+    "out_format": "fbx",
+    "original_model_id": "639cc4b0-aaa1-4778-93f4-d3a5a5d63f39"
+  },
+  "output_fields": [
+    "model_url",
+    "rendered_image_url"
+  ],
+  "credits_consumed": 25,
+  "created_at": "2026-12-16T02:49:09.328257Z",
+  "completed_at": "2026-12-16T02:49:25.510066Z",
+  "files": [
+    "model.fbx",
+    "rendered_image.webp",
+    "preview.png"
+  ]
+}
